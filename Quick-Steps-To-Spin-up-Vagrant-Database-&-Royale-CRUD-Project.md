@@ -1,4 +1,4 @@
-[Following steps are for quick use and not extensively explained]
+[Following steps are for quick use and not extensively written]
 
 1. One-time Setup: Open `Moonshine > Settings > Vagrant> Linked Instances` and Add an entry for [DominoVagrant/demo](https://github.com/DominoVagrant/demo) : http://127.0.0.1:8096
 2. Open the CameraAPI project
